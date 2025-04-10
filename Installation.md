@@ -33,3 +33,8 @@ pip install -e oncopipe
 ```
 
 5. Run a demo workflow
+
+```bash
+cd ../demo
+./run_demo.sh
+```
