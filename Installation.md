@@ -2,7 +2,7 @@ In principle, AULE installation follows similar path as the original [LCR pipeli
 
 ### Quick start
 
-1. Install `conda` with [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main)(recommended) or [Anaconda](https://www.anaconda.com/download). 
+1. Install `conda` with [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main)(recommended). Conda is an open-source package and environment management system that simplifies installing, updating, and managing software packages and their dependencies across platforms like Windows, macOS, and Linux. 
 
 ```bash
 # Test conda installation
@@ -16,9 +16,9 @@ git clone https://github.com/Hodson-Bioinformatics/Aule
 cd Aule
 ```
 
-3. Create `conda` environment for running Aule 
+3. Create `conda` environment for running Aule. The environment template file `setup/envs/aule_py3.7.yaml` specifies the environment name, channels, and dependencies. It ensures reproducible environments by installing the exact packages and versions listed in the file.
 
-This will install basic dependencies and the `snakemake` workflow manager system (tested with 7.24.0).
+This will install basic dependencies together the `snakemake` workflow manager system (tested with Snakemake 7.24.0).
 
 ```bash
 conda env create -f setup/envs/aule_py3.7.yaml
