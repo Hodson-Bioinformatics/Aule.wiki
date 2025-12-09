@@ -1,6 +1,6 @@
 In principle, AULE installation follows similar path as the original [LCR pipeline](https://lcr-modules.readthedocs.io/en/latest/for_users.html). However, we have introduced several modifications to keep environment stable and have expanded the setup documentation to address key considerations before initiating your first AULE run.
 
-### 🧨 Quick start
+### 🧨 Installation
 
 1. Install `conda` with [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main)(recommended). Conda is an open-source package and environment management system that simplifies installing, updating, and managing software packages and their dependencies across platforms like Windows, macOS, and Linux. 
 
@@ -32,13 +32,23 @@ cd lcr-modules/
 pip install -e oncopipe 
 ```
 
-5. Run a demo workflow
+### 🎤 Demo workflow
 
 The demo runs the AULE preprocessing module over a toy dataset.
 
+1. Inspect samples and config:
+
+   - ``demo/data/samples.tsv`` – sample sheet (columns such as ``sample_id``, ``seq_type``, ``genome_build``, ``sample_fastq_*``)
+   - ``demo/config_demo.yaml`` – project settings, resource and thread overrides
+   - ``demo/Snakemake_demo.smk`` – Master Snakemake file defining modules for this workflow
+
+
+2. Launch Snakemake from ``demo/``:
+
 ```bash
-cd ../demo
-./run_demo.sh
+   cd demo
+   conda activate aule_py3.7
+   ./run_demo.sh
 ```
 
 This will:
