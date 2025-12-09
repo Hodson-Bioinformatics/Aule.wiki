@@ -1,6 +1,3 @@
-AULE
-==================
-
 **Automated Ultrasensitive Lymphoma Evaluation (AULE)** is an open-source, modular Snakemake pipeline for end-to-end analysis of circulating tumour DNA (ctDNA) in Large B-cell Lymphoma (LBCL).
 
 ## 🚀 Getting Started 
