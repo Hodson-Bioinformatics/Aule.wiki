@@ -10,4 +10,5 @@
 [Wildcards](https://github.com/Hodson-Bioinformatics/Aule/wiki/Typical-run-setup#config-file)    
 [Available modules](https://github.com/Hodson-Bioinformatics/Aule/wiki/AULE-modules)      
 
-### Contributing 
+### Contributing  
+[Reporting an issue](https://github.com/Hodson-Bioinformatics/Aule/wiki/Contributing-to-AULE#%EF%B8%8Freporting-issues)   
