@@ -12,3 +12,4 @@
 
 ### Contributing  
 [Reporting an issue](https://github.com/Hodson-Bioinformatics/Aule/wiki/Contributing-to-AULE#%EF%B8%8Freporting-issues)   
+[Development workflow](https://github.com/Hodson-Bioinformatics/Aule/wiki/Contributing-to-AULE#%EF%B8%8F-development-workflow)   
