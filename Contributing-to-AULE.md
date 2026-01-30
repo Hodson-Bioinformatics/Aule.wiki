@@ -3,13 +3,13 @@ Thank you for your interest in contributing to AULE! We welcome issues, feature 
 ### 📚 Code of Conduct
 All contributors are expected to follow a respectful and inclusive code of conduct. 
 
-### ❗️Reporting Issues
+## ❗️Reporting Issues
 * Use the [Issues](https://github.com/Hodson-Bioinformatics/Aule/issues) tab to report bugs, propose enhancements, or ask for support.
 * Provide a clear title and detailed description.
 * Include steps to reproduce the problem, expected behaviour, and actual behaviour.
 * Label appropriately (e.g. bug, enhancement, question).
 
-### ⚙️ Development Workflow
+## ⚙️ Development Workflow
 We follow a fork-and-pull-request workflow:
 * Fork the repository to your GitHub account.
 * Clone your fork locally:  
